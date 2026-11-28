@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liencon | Soluciones industriales</title>
+  <meta name="description" content="Liencon: tableros eléctricos, tratamiento de agua y equipos de proceso a la medida.">
+  <link rel="icon" href="images/Logo%20Liencon%20nuevo.webp">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Bulma CSS + Font Awesome (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top bar -->
+  <div class="topbar is-hidden-mobile">
+    <div class="container is-flex is-justify-content-space-between">
+      <div>
+        <a href="tel:+573006563724"><i class="fa-solid fa-phone"></i> +57 300 656 3724</a>
+        <a href="mailto:proyectos@liencon.com"><i class="fa-solid fa-envelope"></i> proyectos@liencon.com</a>
+      </div>
+      <div class="social">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar is-fixed-top-desktop" id="main-navbar" aria-label="Navegación principal">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item" href="#inicio"><img src="images/Logo%20Liencon%20nuevo.webp" alt="Liencon" class="brand-logo"></a>
+        <a role="button" class="navbar-burger" id="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbar-menu">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div class="navbar-menu" id="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="#inicio">Inicio</a>
+          <a class="navbar-item" href="#servicios">Líneas</a>
+          <a class="navbar-item" href="#empresa">Empresa</a>
+          <a class="navbar-item" href="#proyectos">Proyectos</a>
+          <div class="navbar-item">
+            <a class="button is-accent" href="#contacto">Contáctanos</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero slider -->
+  <section class="hero-slider" id="inicio">
+    <div class="slide is-active">
+      <div class="slide-content">
+        <p class="kicker">Ingeniería y fabricación nacional</p>
+        <h1 class="title is-1">Tableros eléctricos y de <span>automatización</span></h1>
+        <p class="subtitle">Diseño, montaje y puesta en marcha para la industria.</p>
+      </div>
+      <img class="slide-img" src="images/Tablero5.webp" alt="">
+    </div>
+    <div class="slide">
+      <div class="slide-content">
+        <p class="kicker">Tratamiento de agua</p>
+        <h1 class="title is-1">Sistemas DAF, filtración y <span>dosificación</span></h1>
+        <p class="subtitle">Equipos a la medida para procesos industriales.</p>
+      </div>
+      <img class="slide-img" src="images/DAF1.webp" alt="">
+    </div>
+    <div class="slide">
+      <div class="slide-content">
+        <p class="kicker">Equipos de proceso</p>
+        <h1 class="title is-1">Fabricamos soluciones <span>integrales</span></h1>
+        <p class="subtitle">Preparadores de polímero, agitadores y skids en acero inoxidable.</p>
+      </div>
+      <img class="slide-img" src="images/Preparador%20Polimero%201.webp" alt="">
+    </div>
+    <div class="slide">
+      <div class="slide-content">
+        <p class="kicker">Monitoreo y control</p>
+        <h1 class="title is-1">Dashboards de <span>monitoreo</span></h1>
+        <p class="subtitle">Visualice en tiempo real presión, caudal, niveles y estado de sus equipos desde cualquier lugar.</p>
+      </div>
+      <img class="slide-img slide-img-dark" src="images/dashboard.svg" alt="Dashboard de monitoreo de planta">
+    </div>
+
+    <button class="slider-arrow prev" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="slider-arrow next" aria-label="Siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="slider-dots"></div>
+  </section>
+
+  <!-- Value proposition / services -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section-head has-text-centered">
+        <p class="kicker">Propuesta de valor</p>
+        <h2 class="title is-2">Soluciones de ingeniería para su planta</h2>
+        <p class="lead">Acompañamos cada proyecto desde el diseño hasta la puesta en marcha, con equipos confiables y hechos a la medida.</p>
+      </div>
+
+      <div class="columns is-multiline">
+        <div class="column is-12-mobile is-6-tablet is-4-desktop">
+          <article class="service-card">
+            <figure class="service-img" style="background-image:url('images/Tablero2.webp')"></figure>
+            <div class="service-body">
+              <span class="service-icon"><i class="fa-solid fa-bolt"></i></span>
+              <h3 class="title is-4">Tableros eléctricos</h3>
+              <p>Tableros de fuerza, control y automatización con PLC y variadores.</p>
+            </div>
+          </article>
+        </div>
+        <div class="column is-12-mobile is-6-tablet is-4-desktop">
+          <article class="service-card">
+            <figure class="service-img" style="background-image:url('images/Skid1.webp')"></figure>
+            <div class="service-body">
+              <span class="service-icon"><i class="fa-solid fa-droplet"></i></span>
+              <h3 class="title is-4">Tratamiento de agua</h3>
+              <p>Sistemas DAF, filtración y preparadores de polímero.</p>
+            </div>
+          </article>
+        </div>
+        <div class="column is-12-mobile is-12-tablet is-4-desktop">
+          <article class="service-card">
+            <figure class="service-img" style="background-image:url('images/Agitador1.webp')"></figure>
+            <div class="service-body">
+              <span class="service-icon"><i class="fa-solid fa-gears"></i></span>
+              <h3 class="title is-4">Equipos de proceso</h3>
+              <p>Agitadores, boquillas, skids y estructuras metálicas.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full-width banner -->
+  <section class="banner" style="background-image:url('images/Tablero6.webp')">
+    <div class="container has-text-centered">
+      <h2 class="title is-2">Fabricamos soluciones integrales para la industria</h2>
+      <p>Ingeniería eléctrica, mecánica y de procesos en un solo aliado.</p>
+      <a href="#contacto" class="button is-accent is-medium">Solicitar cotización</a>
+    </div>
+  </section>
+
+  <!-- Company features -->
+  <section class="section" id="empresa">
+    <div class="container">
+      <div class="section-head has-text-centered">
+        <p class="kicker">Nuestra empresa</p>
+        <h2 class="title is-2">¿Por qué Liencon?</h2>
+      </div>
+      <div class="columns is-multiline">
+        <div class="column is-6-tablet is-3-desktop">
+          <div class="feature">
+            <i class="fa-solid fa-award"></i>
+            <h3 class="title is-5">Experiencia y calidad</h3>
+            <p>Procesos controlados y materiales certificados.</p>
+          </div>
+        </div>
+        <div class="column is-6-tablet is-3-desktop">
+          <div class="feature">
+            <i class="fa-solid fa-ruler-combined"></i>
+            <h3 class="title is-5">Personalización</h3>
+            <p>Proyectos a la medida de sus necesidades.</p>
+          </div>
+        </div>
+        <div class="column is-6-tablet is-3-desktop">
+          <div class="feature">
+            <i class="fa-solid fa-handshake"></i>
+            <h3 class="title is-5">Acompañamiento</h3>
+            <p>Soporte cercano antes, durante y después.</p>
+          </div>
+        </div>
+        <div class="column is-6-tablet is-3-desktop">
+          <div class="feature">
+            <i class="fa-solid fa-compass-drafting"></i>
+            <h3 class="title is-5">Ingeniería</h3>
+            <p>Diseño, fabricación e inspección de equipos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section has-background-light-gray" id="proyectos">
+    <div class="container">
+      <div class="section-head has-text-centered">
+        <p class="kicker">Proyectos</p>
+        <h2 class="title is-2">Nuestro trabajo</h2>
+      </div>
+      <div class="gallery">
+        <a href="images/Tablero3.webp" class="gallery-item"><img src="images/Tablero3.webp" alt="Tablero eléctrico" loading="lazy"></a>
+        <a href="images/DAF1.webp" class="gallery-item"><img src="images/DAF1.webp" alt="Sistema DAF" loading="lazy"></a>
+        <a href="images/Boquilla1.webp" class="gallery-item"><img src="images/Boquilla1.webp" alt="Boquilla" loading="lazy"></a>
+        <a href="images/Preparador%20Polimero%201.webp" class="gallery-item"><img src="images/Preparador%20Polimero%201.webp" alt="Preparador de polímero" loading="lazy"></a>
+        <a href="images/Tablero4.webp" class="gallery-item"><img src="images/Tablero4.webp" alt="Tablero de control" loading="lazy"></a>
+        <a href="images/Agitador1.webp" class="gallery-item"><img src="images/Agitador1.webp" alt="Agitador" loading="lazy"></a>
+        <a href="images/Skid1.webp" class="gallery-item"><img src="images/Skid1.webp" alt="Skid de filtración" loading="lazy"></a>
+        <a href="images/Soldadura1.webp" class="gallery-item"><img src="images/Soldadura1.webp" alt="Soldadura" loading="lazy"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="modal" id="lightbox">
+    <div class="modal-background"></div>
+    <div class="modal-content"><img id="lightbox-img" src="" alt=""></div>
+    <button class="modal-close is-large" aria-label="Cerrar"></button>
+  </div>
+
+  <!-- Footer / contact -->
+  <footer class="footer" id="contacto">
+    <div class="container">
+      <div class="columns">
+        <div class="column is-6">
+          <img src="images/Logo%20Liencon%20nuevo.webp" alt="Liencon" class="footer-logo">
+          <p>Tableros eléctricos, tratamiento de agua y equipos de proceso para la industria.</p>
+        </div>
+        <div class="column is-6">
+          <h4 class="title is-5">Contáctanos</h4>
+          <p><i class="fa-solid fa-phone"></i> <a href="tel:+573006563724">+57 300 656 3724</a></p>
+          <p><i class="fa-solid fa-envelope"></i> <a href="mailto:proyectos@liencon.com">proyectos@liencon.com</a></p>
+          <p><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/573006563724" target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="current-year"></span> Liencon. Todos los derechos reservados.</p>
+        <a href="#inicio" aria-label="Volver arriba" class="to-top"><i class="fa-solid fa-arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/573006563724" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+  <script src="app.js"></script>
+</body>
+</html>

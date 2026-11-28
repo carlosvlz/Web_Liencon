@@ -1,0 +1,324 @@
+/* ===== Brand colors (from Liencon logo: black + blue #0037DC) ===== */
+:root {
+  --brand-navy: #0A0F1F;        /* titles (near black) */
+  --brand-navy-dark: #070B17;   /* top bar and footer */
+  --brand-blue: #0037DC;        /* logo blue */
+  --brand-blue-light: #5C82FF;  /* blue text on dark backgrounds */
+  --brand-accent: #0037DC;
+  --brand-accent-dark: #002AAB;
+  --text-dark: #1F2933;
+  --text-muted: #5B6770;
+  --bg-light: #F4F6F9;
+  --white: #FFFFFF;
+}
+
+/* ===== Base ===== */
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  font-family: "Open Sans", sans-serif;
+  color: var(--text-dark);
+  background: var(--white);
+}
+.title, .navbar-item, .button, .kicker {
+  font-family: "Montserrat", sans-serif;
+}
+.title { color: var(--brand-navy); }
+.has-background-light-gray { background: var(--bg-light); }
+
+/* Accent button */
+.button.is-accent {
+  background: var(--brand-accent);
+  color: var(--white);
+  border: none;
+  font-weight: 700;
+}
+.button.is-accent:hover { background: var(--brand-accent-dark); color: var(--white); }
+
+/* ===== Top bar ===== */
+.topbar {
+  background: var(--brand-navy-dark);
+  font-size: 0.85rem;
+  padding: 0.4rem 1rem;
+}
+.topbar a { color: #CFD8E3; margin-right: 1.25rem; }
+.topbar a:hover { color: var(--brand-accent); }
+.topbar .social a { margin: 0 0 0 1rem; }
+
+/* ===== Navbar ===== */
+.navbar {
+  background: var(--white);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  transition: padding 0.3s;
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+.navbar.is-scrolled { box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12); }
+.brand-logo { max-height: 2.4rem !important; }
+.navbar-item { font-weight: 600; color: var(--brand-navy); }
+a.navbar-item:hover { color: var(--brand-accent); background: transparent; }
+.navbar-burger { color: var(--brand-navy); }
+
+/* ===== Hero slider =====
+   Split layout: text on a dark panel (left), full photo without cropping (right) */
+.hero-slider {
+  position: relative;
+  height: 80vh;
+  min-height: 500px;
+  max-height: 760px;
+  overflow: hidden;
+  background: var(--brand-navy-dark);
+}
+.slide {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 45% 55%;
+  opacity: 0;
+  transition: opacity 0.9s ease;
+}
+.slide.is-active { opacity: 1; z-index: 1; }
+.slide-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2rem 3rem 2rem max(5rem, calc((100vw - 1344px) / 2));
+  background: linear-gradient(135deg, var(--brand-navy-dark) 0%, #0D1B45 100%);
+}
+/* Photo is shown complete on a light background, like a product catalog */
+.slide-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #EEF0F3;
+  padding: 1.5rem;
+}
+.slide-content .title { color: var(--white); line-height: 1.15; }
+.slide-content .title span { color: var(--brand-blue-light); }
+.slide-content .subtitle { color: #DDE6EF; }
+.kicker {
+  color: var(--brand-accent);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  margin-bottom: 0.75rem;
+}
+
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  background: rgba(7, 11, 23, 0.6);
+  color: var(--white);
+  border: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.slider-arrow:hover { background: var(--brand-accent); }
+.slider-arrow.prev { left: 1.5rem; }
+.slider-arrow.next { right: 1.5rem; }
+
+.slider-dots {
+  position: absolute;
+  bottom: 1.5rem;
+  left: max(5rem, calc((100vw - 1344px) / 2));
+  z-index: 2;
+  display: flex;
+  gap: 0.5rem;
+}
+.slider-dots button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--white);
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+.slider-dots button.is-active { background: var(--brand-accent); border-color: var(--brand-accent); }
+
+/* ===== Section headers ===== */
+.section { padding: 5rem 1.5rem; }
+.section-head { max-width: 720px; margin: 0 auto 3rem; }
+.lead { color: var(--text-muted); font-size: 1.1rem; }
+
+/* ===== Service cards ===== */
+.service-card {
+  background: var(--white);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 24px rgba(0, 55, 220, 0.08);
+  height: 100%;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.service-card:hover { transform: translateY(-6px); box-shadow: 0 14px 34px rgba(0, 55, 220, 0.16); }
+.service-img {
+  height: 220px;
+  background-size: cover;
+  background-position: center;
+  background-color: var(--bg-light);
+}
+.service-body { padding: 2rem 1.5rem 1.75rem; position: relative; }
+.service-icon {
+  position: absolute;
+  top: -26px;
+  left: 1.5rem;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--brand-accent);
+  color: var(--white);
+  display: grid;
+  place-items: center;
+  font-size: 1.3rem;
+}
+.service-body p { color: var(--text-muted); margin-bottom: 1rem; }
+.link-more { color: var(--brand-blue); font-weight: 700; }
+.link-more:hover { color: var(--brand-accent); }
+
+/* ===== Banner ===== */
+.banner {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 7rem 1.5rem;
+}
+.banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(7, 11, 23, 0.85);
+}
+.banner .container { position: relative; }
+.banner .title { color: var(--white); }
+.banner p { color: #DDE6EF; margin-bottom: 1.75rem; font-size: 1.1rem; }
+
+/* ===== Features ===== */
+.feature {
+  text-align: center;
+  padding: 2rem 1.25rem;
+  border-radius: 10px;
+  border-bottom: 4px solid transparent;
+  transition: border-color 0.3s, background 0.3s;
+  height: 100%;
+}
+.feature:hover { background: var(--bg-light); border-color: var(--brand-accent); }
+.feature i { font-size: 2.4rem; color: var(--brand-blue); margin-bottom: 1rem; }
+.feature p { color: var(--text-muted); }
+
+/* ===== Gallery ===== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+.gallery-item {
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--white);
+}
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+.gallery-item:hover img { transform: scale(1.08); }
+#lightbox .modal-content { width: auto; max-width: 90vw; }
+#lightbox img { max-height: 85vh; display: block; margin: 0 auto; border-radius: 6px; }
+
+/* ===== Footer ===== */
+.footer {
+  background: var(--brand-navy-dark);
+  color: #CFD8E3;
+  padding: 4rem 1.5rem 1.5rem;
+}
+.footer .title { color: var(--white); }
+.footer a { color: #CFD8E3; }
+.footer a:hover { color: var(--brand-accent); }
+.footer p { margin-bottom: 0.5rem; }
+.footer i { color: var(--brand-accent); width: 1.2rem; }
+/* Logo on a white pill so it stays readable on dark footer */
+.footer-logo { height: 52px; margin-bottom: 1rem; background: var(--white); padding: 8px 14px; border-radius: 8px; }
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+}
+.to-top {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--brand-accent);
+  display: grid;
+  place-items: center;
+}
+.to-top i { color: var(--white); width: auto; }
+
+/* Floating WhatsApp button */
+.whatsapp-float {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25D366;
+  color: var(--white);
+  display: grid;
+  place-items: center;
+  font-size: 1.8rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  z-index: 40;
+}
+.whatsapp-float:hover { color: var(--white); transform: scale(1.08); }
+
+/* ===== Reveal on scroll ===== */
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s, transform 0.7s; }
+.reveal.is-visible { opacity: 1; transform: none; }
+
+/* ===== Responsive ===== */
+@media (max-width: 1023px) {
+  .slide { grid-template-columns: 50% 50%; }
+  .slide-content .title.is-1 { font-size: 2.4rem; }
+  .navbar-menu { box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08); }
+  .navbar-menu .button { width: 100%; }
+  .gallery { grid-template-columns: repeat(3, 1fr); }
+  .banner { background-attachment: scroll; }
+}
+@media (max-width: 768px) {
+  /* Mobile: photo on top, text below */
+  .hero-slider { height: 640px; max-height: none; }
+  .slide { grid-template-columns: 1fr; grid-template-rows: 45% 55%; }
+  .slide-img { grid-row: 1; padding: 0.75rem; }
+  .slide-content { grid-row: 2; justify-content: flex-start; padding: 1.75rem 1.25rem 3rem; }
+  .slide-content .title.is-1 { font-size: 1.8rem; }
+  .slider-dots { left: 1.25rem; }
+  .slider-arrow { display: none; }
+  .section { padding: 3.5rem 1rem; }
+  .section-head .title.is-2, .banner .title.is-2 { font-size: 1.7rem; }
+  .gallery { grid-template-columns: repeat(2, 1fr); gap: 0.6rem; }
+  .banner { padding: 4.5rem 1rem; }
+  .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+}
+
+/* Lighter blue for small text/icons on dark backgrounds (better contrast) */
+.slide-content .kicker,
+.footer p i,
+.topbar a:hover,
+.footer a:hover { color: var(--brand-blue-light); }
+
+/* Dashboard slide: darker background so the screen blends in */
+.slide-img-dark { background: #1A2240; }
